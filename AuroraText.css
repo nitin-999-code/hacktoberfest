@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at bottom, #020024, #090979, #00d4ff);
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+.aurora-container {
+  text-align: center;
+}
+
+.aurora-text {
+  font-size: 5rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  background: linear-gradient(
+    120deg,
+    #00ffff,
+    #ff00c8,
+    #00ff73,
+    #ff8800,
+    #00ffff
+  );
+  background-size: 300%;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: auroraFlow 4s ease-in-out infinite;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+}
+
+@keyframes auroraFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
